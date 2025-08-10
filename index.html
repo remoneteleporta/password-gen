@@ -1,0 +1,22 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <main>
+        <section class="pwdgen">
+        <h1>Generate a <span id=greentxt>random password</span></h1>
+        <p class="ptext">Never use an insecure password again.</p>
+        <span id=greentxt>Choose password length</span></p>
+        <input type="number" id="pwdlen" min="8" max="15">
+        <button id="pwdgen-btn" onclick="generate()">Generate passwords</button>
+        <hr id="line">
+        <div class="pwd-box">
+            <span class="pwd" id="pwd1" onclick="copyToClipboard(this)"></span>
+            <span class="pwd" id="pwd2" onclick="copyToClipboard(this)"></span>
+        </div>
+        <script src="index.js"></script>
+        </section>
+        </main>
+    </body>
+</html>

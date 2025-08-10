@@ -1,0 +1,72 @@
+body {
+    margin: auto;
+    width: 450px;
+    color: white;
+}
+
+h1 {
+  font-size: xx-large;
+}
+
+#greentxt{
+    color: #10B981;
+    display: block;
+}
+
+.ptext{
+    color: #D5D4D8;
+}
+
+.pwdgen{
+    background-color: #1F2937;
+    border: 5px solid white;
+    border-radius: 15px;
+    padding: 50px 30px;
+}
+
+#pwdgen-btn{
+    background-color: #10B981;
+    padding: 8px 20px;
+    color: white;
+    border: 0;
+    border-radius: 4px;
+    font-size: small;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+#line{
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.05);
+  transform: scaleY(0.2);
+}
+
+.pwd-box{
+    display: flex;
+    justify-content: space-around;
+}
+
+.pwd{
+    background: #273549;
+    color: #55F991;
+    border-radius: 5px;
+    font-size: small;
+    width: 170px;
+    height: 20px;
+  text-align: center;
+  white-space: nowrap;
+  padding: 5px 1px;
+  margin-top: 20px;
+}
+
+#pwdlen{
+    background: #273549;
+    color: #55F991;
+    border-radius: 5px;
+    font-size: small;
+    width: 50px;
+    height: 25px;
+  text-align: center;
+  white-space: nowrap;
+  margin-top: 20px;
+}
